@@ -1,4 +1,4 @@
-# Tiny LIS solver, revised.
+# Tiny LIS: patience sorting with bisect tails.
 import glob,bisect
 p,=glob.glob('/input/*');f=open('/output'+p[6:-2]+'out','w')
 for l in[*open(p)][2::2]:
